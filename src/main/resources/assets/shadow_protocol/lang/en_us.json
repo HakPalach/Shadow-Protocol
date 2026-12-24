@@ -1,0 +1,10 @@
+{
+  "itemGroup.shadow_protocol": "Shadow Protocol",
+  "item.shadow_protocol.echo_shard": "Echo Shard",
+  "item.shadow_protocol.field_notes": "Field Notes",
+  "item.shadow_protocol.signal_flare": "Signal Flare",
+  "message.shadow_protocol.field_notes": "Field note: The silence out here feels deliberate.",
+  "message.shadow_protocol.anomaly_1": "You hear a faint chime somewhere in the dark.",
+  "message.shadow_protocol.anomaly_2": "For a moment, the night feels unnaturally quiet.",
+  "message.shadow_protocol.anomaly_3": "Something distant answers with a hollow echo."
+}
