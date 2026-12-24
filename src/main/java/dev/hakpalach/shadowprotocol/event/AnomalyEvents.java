@@ -39,7 +39,7 @@ public final class AnomalyEvents {
             return;
         }
 
-        if (!level.isNight() || !level.random.nextInt(9000).equals(0)) {
+        if (!level.isNight() || level.random.nextInt(9000) != 0) {
             return;
         }
 
