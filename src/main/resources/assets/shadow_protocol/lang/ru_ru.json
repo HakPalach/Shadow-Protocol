@@ -1,0 +1,10 @@
+{
+  "itemGroup.shadow_protocol": "Shadow Protocol",
+  "item.shadow_protocol.echo_shard": "Осколок эха",
+  "item.shadow_protocol.field_notes": "Полевой журнал",
+  "item.shadow_protocol.signal_flare": "Сигнальная ракета",
+  "message.shadow_protocol.field_notes": "Запись: Кажется, сама тишина здесь наблюдает за тобой.",
+  "message.shadow_protocol.anomaly_1": "В темноте раздаётся тихий звон.",
+  "message.shadow_protocol.anomaly_2": "На мгновение ночь становится неестественно тихой.",
+  "message.shadow_protocol.anomaly_3": "Что-то вдали отвечает глухим эхом."
+}
