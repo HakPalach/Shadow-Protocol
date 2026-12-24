@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:book" },
+    { "item": "shadow_protocol:echo_shard" }
+  ],
+  "result": {
+    "item": "shadow_protocol:field_notes",
+    "count": 1
+  }
+}
